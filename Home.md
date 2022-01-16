@@ -2,4 +2,5 @@ Welcome to the AR_VR_Project_UXD wiki! The full documentation of the project can
 To read the full documentation, please download the pdf-file.
 
 Kind regards, 
+
 Viktoria Langeder and Sadia Butt
